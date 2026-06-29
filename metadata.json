@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Leak",
+  "description": "Автономный AI-дайджест удивительных и дерзких новостей из мира науки и ИИ с интеграцией Telegram-бота.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
